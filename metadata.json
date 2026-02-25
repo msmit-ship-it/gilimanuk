@@ -1,0 +1,5 @@
+{
+  "name": "MSM Parking Monitoring Dashboard - Pelabuhan Gilimanuk",
+  "description": "Dashboard monitoring parkir nontunai profesional untuk MSM Parking dan BPD Bali di Pelabuhan Gilimanuk. Audit-ready, monitoring PAD, biaya layanan, dan settlement.",
+  "requestFramePermissions": []
+}
